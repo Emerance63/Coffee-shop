@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Coffee Shop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <h2 id="greeting"></h2>
+  <div class="pop" id="pop"></div>
+
+  <header>
+    <button onclick="changeTheme()" id="toggle">Dark</button>
+
+    <nav>
+      <div class="navigation-1">
+        <img src="image/download.jpg" alt="coffee logo" class="img" />
+
+        <div class="navigation">
+          <a href="#Home">Home</a>
+          <a href="#About">About</a>
+          <a href="#Menu">Menu</a>
+          <a href="#Contact">Contact</a>
+        </div>
+
+        <div id="search">
+          <input id="input-1" type="text" placeholder="Search..." />
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    
+    <section class="Hero-section">
+      <div id="Home">
+        <div>
+          <h1>Welcome to Our Coffee Shop</h1>
+          <h1>A simple, timeless choice often paired with "Bon Appétit".</h1>
+
+          <article>
+            <p>
+              Step inside and experience the rich aroma of freshly brewed coffee crafted with care and passion. 
+              At our coffee shop, every cup tells a story—from ethically sourced beans to perfectly balanced flavors.
+              Whether you’re starting your morning, meeting friends, or taking a quiet break, we provide a warm and
+              inviting space just for you. Sit back, relax, and let every sip brighten your day.
+            </p>
+          </article>
+
+          <!-- <button id="order-now">Order Now</button> -->
+        </div>
+
+        <img src="image/image2-removebg-preview.png" alt="coffee cup" />
+      </div>
+    </section>
+
+    
+    <section id="About">
+      <div>
+        <img id="image-3" src="image/image 4.jpg" alt="coffee" />
+      </div>
+
+      <div>
+        <h1>About Us</h1>
+        <article>
+          At Aime Coffee Shop, we believe coffee is more than just a drink—it’s an experience that brings people together.
+          Founded with a passion for quality and community, our shop offers a welcoming space where everyone feels at home.
+          We carefully select our beans from trusted farmers and roast them to perfection to bring out their unique flavors.
+          Whether you're a daily visitor or stepping in for the first time, our goal is to create moments of comfort,
+          creativity, and connection through every cup we serve.
+        </article>
+      </div>
+    </section>
+
+    
+    <section id="feacture-section">
+      <div>
+        <img id="image-3" src="image/image3.jpg" alt="coffee" />
+      </div>
+
+      <div>
+        <h1>Why Choose Us</h1>
+        <article>
+          Choosing our coffee shop means choosing quality, care, and consistency. We pride ourselves on using
+          high-quality beans that are ethically sourced and expertly roasted. Our baristas are passionate about
+          delivering the perfect cup every time, ensuring that each drink meets the highest standards. Beyond coffee,
+          we offer a relaxing atmosphere where you can unwind, work, or connect with others. It’s not just about coffee—
+          it’s about creating an experience you’ll want to return to again and again.
+        </article>
+      </div>
+    </section>
+
+    
+    <section id="Contact">
+
+      <div id="form">
+        <form>
+          <h3>Contact Us</h3>
+
+          <label>Name</label>
+          <input type="text" id="name" placeholder="Enter Your Name" />
+
+          <label>Email</label>
+          <input type="text" id="email" placeholder="Enter Your Email" />
+
+          <textarea id="text" placeholder="Share your thoughts, suggestions, or feedback"></textarea>
+
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+
+      <div>
+        <h3>Coffee Menu</h3>
+
+        <p>
+          Explore our carefully crafted coffee selection. Use the search below to quickly find your favorite drink.
+        </p>
+
+        <ul id="list"></ul>
+
+        <input 
+          id="coffeeSearch" 
+          type="text" 
+          placeholder="Search coffee..." 
+          oninput="filterCoffee()" 
+        />
+      </div>
+
+    </section>
+
+    
+    <section>
+      <h3>Quick Calculator</h3>
+      <p>Use this simple tool to add two numbers instantly.</p>
+
+      <form>
+        <input type="number" id="num1" placeholder="Enter first number" />
+        <input type="number" id="num2" placeholder="Enter second number" />
+
+        <button type="submit">Add</button>
+        <div id="show"></div>
+      </form>
+    </section>
+
+    
+    <section>
+      <div id="quiz-container">
+
+        <h2 id="question"></h2>
+
+        <div id="answers">
+          <button class="answer"></button>
+          <button class="answer"></button>
+          <button class="answer"></button>
+          <button class="answer"></button>
+        </div>
+
+        <p id="result"></p>
+        <button id="next">Next</button>
+
+      </div>
+    </section>
+
+    
+    <section>
+      <h3>Odd / Even Checker</h3>
+
+      <p>
+        Enter any number below and find out instantly whether it is odd or even.
+        This is a simple interactive tool to help you understand numbers better.
+      </p>
+
+      <input id="oddInput" type="number" placeholder="Enter a number" />
+
+      <button onclick="checkOddEven()">Check</button>
+
+      <div id="outputOddEven"></div>
+    </section>
+
+  </main>
+
+  <hr />
+
+  <footer>
+    <a href="#Home">Home</a>
+    <a href="#About">About</a>
+    <a href="#Menu">Menu</a>
+    <a href="#Contact">Contact</a>
+
+    <address>
+      Tel: 0781116376 <br />
+      Email: iribagizaemerance@gmail.com
+    </address>
+  </footer>
+
+  <script src="./index.js"></script>
+
+</body>
+</html>
